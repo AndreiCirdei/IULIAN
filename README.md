@@ -38,6 +38,22 @@ Le bouton "Télécharger mon CV" pointe vers un fichier différent selon la lang
 
 Dépose simplement les 3 PDF dans `public/` avec ces noms exacts. Si un fichier est manquant, le lien renverra une erreur 404 pour cette langue uniquement — pense à fournir les 3.
 
+Le bouton ouvre le PDF dans un nouvel onglet (le visiteur peut le consulter directement ou le télécharger depuis la visionneuse de son navigateur).
+
+### Galerie photos (section "Photos")
+
+La section "Photos" (entre Formation et Compétences) affiche un carrousel de photos prises pendant tes cours. Dépose jusqu'à 5 images dans `public/` avec ces noms exacts :
+
+| Fichier            |
+| ------------------ |
+| `public/ecole-1.jpg` |
+| `public/ecole-2.jpg` |
+| `public/ecole-3.jpg` |
+| `public/ecole-4.jpg` |
+| `public/ecole-5.jpg` |
+
+Tant qu'une image n'existe pas, un placeholder discret s'affiche à sa place (comme pour la photo de profil) — aucune erreur visible pour le visiteur.
+
 ### Textes / traductions
 
 Tout le texte visible (FR par défaut) est écrit directement dans `index.html`. Les traductions EN et NL sont dans `src/data/i18n.js` (un dictionnaire `{ clé: texte }` par langue). Pour changer un texte :

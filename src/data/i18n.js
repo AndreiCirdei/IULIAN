@@ -8,6 +8,7 @@ export const translations = {
     'nav.about': 'À propos',
     'nav.experience': 'Expérience',
     'nav.education': 'Formation',
+    'nav.gallery': 'Photos',
     'nav.skills': 'Compétences',
     'nav.languages': 'Langues',
     'nav.volunteering': 'Bénévolat',
@@ -17,7 +18,7 @@ export const translations = {
     'hero.kicker': 'Portfolio',
     'hero.tagline': "Futur électricien & technicien CVC — en formation, manuel et motivé",
     'hero.cta.contact': 'Me contacter',
-    'hero.cta.cv': 'Télécharger mon CV',
+    'hero.cta.cv': 'Voir / Télécharger mon CV',
     'hero.scrollHint': 'Faites défiler',
 
     'about.kicker': 'À propos',
@@ -46,6 +47,10 @@ export const translations = {
     'education.ephec.degree': 'Bachelier en électromécanique',
     'education.cess.period': '2019 – 2025',
     'education.cess.degree': "Certificat d'enseignement secondaire supérieur (CESS)",
+
+    'gallery.kicker': "Sur les bancs de l'école",
+    'gallery.title': 'Quelques photos de mes cours',
+    'gallery.subtitle': 'Un aperçu de mon parcours de formation, entre théorie et pratique.',
 
     'skills.kicker': 'Savoir-faire',
     'skills.title': 'Compétences',
@@ -106,6 +111,7 @@ export const translations = {
     'nav.about': 'About',
     'nav.experience': 'Experience',
     'nav.education': 'Education',
+    'nav.gallery': 'Photos',
     'nav.skills': 'Skills',
     'nav.languages': 'Languages',
     'nav.volunteering': 'Volunteering',
@@ -115,7 +121,7 @@ export const translations = {
     'hero.kicker': 'Portfolio',
     'hero.tagline': 'Future electrician & HVAC technician — in training, hands-on and motivated',
     'hero.cta.contact': 'Contact me',
-    'hero.cta.cv': 'Download my CV',
+    'hero.cta.cv': 'View / Download my CV',
     'hero.scrollHint': 'Scroll down',
 
     'about.kicker': 'About',
@@ -144,6 +150,10 @@ export const translations = {
     'education.ephec.degree': "Bachelor's degree in Electromechanics",
     'education.cess.period': '2019 – 2025',
     'education.cess.degree': 'Upper Secondary Education Certificate (CESS)',
+
+    'gallery.kicker': 'Back in class',
+    'gallery.title': 'A few photos from my classes',
+    'gallery.subtitle': 'A glimpse of my training, between theory and hands-on practice.',
 
     'skills.kicker': 'Know-how',
     'skills.title': 'Skills',
@@ -204,6 +214,7 @@ export const translations = {
     'nav.about': 'Over mij',
     'nav.experience': 'Ervaring',
     'nav.education': 'Opleiding',
+    'nav.gallery': "Foto's",
     'nav.skills': 'Vaardigheden',
     'nav.languages': 'Talen',
     'nav.volunteering': 'Vrijwilligerswerk',
@@ -213,7 +224,7 @@ export const translations = {
     'hero.kicker': 'Portfolio',
     'hero.tagline': 'Toekomstig elektricien & HVAC-technicus — in opleiding, manueel en gemotiveerd',
     'hero.cta.contact': 'Contacteer mij',
-    'hero.cta.cv': 'Download mijn cv',
+    'hero.cta.cv': 'Bekijk / Download mijn cv',
     'hero.scrollHint': 'Scroll naar beneden',
 
     'about.kicker': 'Over mij',
@@ -242,6 +253,10 @@ export const translations = {
     'education.ephec.degree': 'Bachelor Elektromechanica',
     'education.cess.period': '2019 – 2025',
     'education.cess.degree': 'Getuigschrift hoger secundair onderwijs (CESS)',
+
+    'gallery.kicker': 'Terug naar de schoolbanken',
+    'gallery.title': 'Enkele foto\'s van mijn lessen',
+    'gallery.subtitle': 'Een kijkje in mijn opleiding, tussen theorie en praktijk.',
 
     'skills.kicker': 'Vakkennis',
     'skills.title': 'Vaardigheden',

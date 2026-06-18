@@ -494,6 +494,14 @@
   max-width: 64ch;
 }
 
+/* ---------- Galerie photos ---------- */
+.gallery__subtitle {
+  max-width: 56ch;
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+  margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
+}
+
 /* ---------- Centres d'intérêt ---------- */
 .interests__swiper {
   padding-bottom: 3rem;
