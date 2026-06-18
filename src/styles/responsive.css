@@ -1,0 +1,26 @@
+/* Ajustements fins pour petits écrans (complète les clamp()/grid déjà fluides). */
+
+@media (max-width: 480px) {
+  .hero__cta {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero__cta .btn {
+    width: 100%;
+  }
+
+  .nav__brand {
+    font-size: 0.95rem;
+  }
+
+  .contact__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 1440px) {
+  :root {
+    --container-width: 1280px;
+  }
+}

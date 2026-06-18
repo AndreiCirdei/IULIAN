@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CIRDEI Iulian-Bernard — Futur électricien &amp; technicien CVC</title>
+    <meta name="description" content="Portfolio de CIRDEI Iulian-Bernard, futur électricien et technicien CVC à Bruxelles : expérience de chantier, formation en électromécanique, compétences et contact." />
+    <meta name="author" content="CIRDEI Iulian-Bernard" />
+    <meta name="theme-color" content="#070b12" />
+
+    <!-- Open Graph / partage social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="CIRDEI Iulian-Bernard — Futur électricien & technicien CVC" />
+    <meta property="og:description" content="Portfolio de CIRDEI Iulian-Bernard : électricité, CVC, formation en électromécanique. Bruxelles, Belgique." />
+    <meta property="og:image" content="https://andreicirdei.github.io/iulian/og-image.svg" />
+    <meta property="og:locale" content="fr_FR" />
+
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="canonical" href="https://andreicirdei.github.io/iulian/" />
+  </head>
+  <body>
+    <!-- Écran de chargement, affiché pendant l'initialisation de la scène 3D -->
+    <div id="loader" class="loader" role="status" aria-label="Chargement du site">
+      <div class="loader__core"></div>
+      <p class="loader__text">Chargement…</p>
+    </div>
+
+    <!-- Barre de progression du scroll -->
+    <div class="scroll-progress" aria-hidden="true">
+      <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+    </div>
+
+    <header class="site-header">
+      <nav class="nav" aria-label="Navigation principale">
+        <a class="nav__brand" href="#hero" aria-label="Retour en haut de page">
+          <span class="nav__brand-bolt" aria-hidden="true"></span>
+          IBC
+        </a>
+
+        <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav__links" id="navLinks">
+          <a href="#about" data-i18n="nav.about">À propos</a>
+          <a href="#experience" data-i18n="nav.experience">Expérience</a>
+          <a href="#education" data-i18n="nav.education">Formation</a>
+          <a href="#skills" data-i18n="nav.skills">Compétences</a>
+          <a href="#languages" data-i18n="nav.languages">Langues</a>
+          <a href="#volunteering" data-i18n="nav.volunteering">Bénévolat</a>
+          <a href="#interests" data-i18n="nav.interests">Intérêts</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </div>
+
+        <div class="nav__lang" role="group" aria-label="Choix de la langue">
+          <button type="button" data-lang="fr" class="nav__lang-btn is-active" aria-pressed="true">FR</button>
+          <button type="button" data-lang="en" class="nav__lang-btn" aria-pressed="false">EN</button>
+          <button type="button" data-lang="nl" class="nav__lang-btn" aria-pressed="false">NL</button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="app">
+      <!-- ================= HERO ================= -->
+      <section id="hero" class="hero" aria-label="Présentation">
+        <canvas id="heroCanvas" class="hero__canvas" aria-hidden="true"></canvas>
+        <div class="hero__gradient" aria-hidden="true"></div>
+
+        <div class="hero__content container">
+          <div class="photo-frame hero__photo-frame">
+            <img
+              class="js-photo"
+              src="%BASE_URL%photo.jpg"
+              alt="Photo de CIRDEI Iulian-Bernard"
+              loading="eager"
+              width="160"
+              height="160"
+            />
+            <div class="photo-frame__placeholder js-photo-placeholder" aria-hidden="true">
+              <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="100" cy="78" r="38" stroke="currentColor" stroke-width="3" />
+                <path d="M30 178c8-44 38-66 70-66s62 22 70 66" stroke="currentColor" stroke-width="3" />
+              </svg>
+            </div>
+          </div>
+
+          <p class="hero__kicker" data-i18n="hero.kicker">Portfolio</p>
+          <h1 class="hero__name">CIRDEI Iulian-Bernard</h1>
+          <p class="hero__tagline" data-i18n="hero.tagline">
+            Futur électricien &amp; technicien CVC — en formation, manuel et motivé
+          </p>
+
+          <div class="hero__cta">
+            <a href="#contact" class="btn btn--primary" data-i18n="hero.cta.contact">Me contacter</a>
+            <a href="%BASE_URL%CV-fr.pdf" class="btn btn--ghost js-cv-link" download data-i18n="hero.cta.cv">Télécharger mon CV</a>
+          </div>
+        </div>
+
+        <a href="#about" class="hero__scroll" aria-label="Faire défiler vers la section suivante">
+          <span class="hero__scroll-text" data-i18n="hero.scrollHint">Faites défiler</span>
+          <span class="hero__scroll-mouse" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <!-- ================= À PROPOS ================= -->
+      <section id="about" class="section about" aria-label="À propos">
+        <div class="container section__inner about__grid">
+          <div class="about__photo reveal" data-reveal="left">
+            <div class="photo-frame about__photo-frame">
+              <img
+                class="js-photo"
+                src="%BASE_URL%photo.jpg"
+                alt="Photo de CIRDEI Iulian-Bernard"
+                loading="lazy"
+                width="480"
+                height="480"
+              />
+              <div class="photo-frame__placeholder js-photo-placeholder" aria-hidden="true">
+                <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="100" cy="78" r="38" stroke="currentColor" stroke-width="3" />
+                  <path d="M30 178c8-44 38-66 70-66s62 22 70 66" stroke="currentColor" stroke-width="3" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__text">
+            <p class="section__kicker reveal" data-i18n="about.kicker">À propos</p>
+            <h2 class="section__title reveal" data-i18n="about.title">Qui suis-je ?</h2>
+            <p class="about__paragraph reveal" data-i18n="about.text">
+              Jeune diplômé de l'enseignement secondaire, manuel et motivé, avec une première expérience de
+              chantier en électricité, chauffage, ventilation et climatisation (CVC). Multilingue — français
+              (langue maternelle), roumain, anglais (B1) et néerlandais (A2) — je recherche un poste d'apprenti
+              ou d'aide-technicien pour me former au métier d'électricien et aux systèmes CVC.
+            </p>
+
+            <ul class="about__badges reveal">
+              <li class="badge">
+                <a href="https://maps.google.com/?q=1090+Bruxelles,+Belgique" target="_blank" rel="noopener">
+                  <span aria-hidden="true">📍</span> 1090 Bruxelles, Belgique
+                </a>
+              </li>
+              <li class="badge"><span aria-hidden="true">🚗</span> <span data-i18n="about.badge.licenseB">Permis B</span></li>
+              <li class="badge"><span aria-hidden="true">🌐</span> <span data-i18n="about.badge.languages">FR · RO · EN · NL</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= EXPÉRIENCE ================= -->
+      <section id="experience" class="section experience" aria-label="Expérience professionnelle">
+        <div class="container section__inner">
+          <p class="section__kicker reveal" data-i18n="experience.kicker">Parcours professionnel</p>
+          <h2 class="section__title reveal" data-i18n="experience.title">Expérience</h2>
+
+          <div class="timeline-wrap">
+          <div class="timeline__progress" aria-hidden="true"></div>
+          <ol class="timeline">
+            <li class="timeline__item reveal">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__card glass">
+                <p class="timeline__period" data-i18n="experience.aniber.period">04/2024 – aujourd'hui (jobs étudiants)</p>
+                <h3 class="timeline__role" data-i18n="experience.aniber.role">Aide / Apprenti</h3>
+                <p class="timeline__org">Aniber SRL · <span data-i18n="experience.aniber.location">Bruxelles</span></p>
+                <ul class="timeline__list">
+                  <li data-i18n="experience.aniber.bullet1">Installation et raccordement de câblages électriques, sous la supervision d'un technicien.</li>
+                  <li data-i18n="experience.aniber.bullet2">Travaux d'installation et de maintenance de systèmes de chauffage, dans le respect des normes de sécurité.</li>
+                  <li data-i18n="experience.aniber.bullet3">Pose et mise en service de systèmes de ventilation et de climatisation (VMC, CVC).</li>
+                  <li data-i18n="experience.aniber.bullet4">Préparation du matériel, approvisionnement du chantier et propreté de l'aire de travail.</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FORMATION ================= -->
+      <section id="education" class="section education" aria-label="Formation">
+        <div class="container section__inner">
+          <p class="section__kicker reveal" data-i18n="education.kicker">Parcours académique</p>
+          <h2 class="section__title reveal" data-i18n="education.title">Formation</h2>
+
+          <div class="timeline-wrap">
+          <div class="timeline__progress" aria-hidden="true"></div>
+          <ol class="timeline">
+            <li class="timeline__item reveal">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__card glass">
+                <p class="timeline__period" data-i18n="education.ephec.period">2025 – aujourd'hui</p>
+                <h3 class="timeline__role" data-i18n="education.ephec.degree">Bachelier en électromécanique</h3>
+                <p class="timeline__org">EPHEC</p>
+              </div>
+            </li>
+            <li class="timeline__item reveal">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__card glass">
+                <p class="timeline__period" data-i18n="education.cess.period">2019 – 2025</p>
+                <h3 class="timeline__role" data-i18n="education.cess.degree">Certificat d'enseignement secondaire supérieur (CESS)</h3>
+                <p class="timeline__org">Collège Saint-Pierre de Jette</p>
+              </div>
+            </li>
+          </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= COMPÉTENCES ================= -->
+      <section id="skills" class="section skills" aria-label="Compétences">
+        <div class="container section__inner">
+          <p class="section__kicker reveal" data-i18n="skills.kicker">Savoir-faire</p>
+          <h2 class="section__title reveal" data-i18n="skills.title">Compétences</h2>
+
+          <div class="skills__grid">
+            <article class="skill-card glass reveal">
+              <div class="skill-card__icon" aria-hidden="true">⚡</div>
+              <h3 data-i18n="skills.electricity.title">Électricité du bâtiment</h3>
+              <ul class="chip-list">
+                <li data-i18n="skills.electricity.item1">Câblage</li>
+                <li data-i18n="skills.electricity.item2">Raccordements</li>
+                <li data-i18n="skills.electricity.item3">Pose de gaines</li>
+                <li data-i18n="skills.electricity.item4">Chemins de câbles &amp; tubage</li>
+                <li data-i18n="skills.electricity.item5">Lecture de schémas simples</li>
+                <li data-i18n="skills.electricity.item6">Tests &amp; mise sous tension simples</li>
+              </ul>
+            </article>
+
+            <article class="skill-card glass reveal">
+              <div class="skill-card__icon" aria-hidden="true">🌀</div>
+              <h3 data-i18n="skills.hvac.title">CVC</h3>
+              <ul class="chip-list">
+                <li data-i18n="skills.hvac.item1">Chauffage</li>
+                <li data-i18n="skills.hvac.item2">Ventilation</li>
+                <li data-i18n="skills.hvac.item3">Climatisation</li>
+                <li data-i18n="skills.hvac.item4">Radiateurs &amp; planchers chauffants</li>
+                <li data-i18n="skills.hvac.item5">Sécurité chantier</li>
+              </ul>
+            </article>
+
+            <article class="skill-card glass reveal">
+              <div class="skill-card__icon" aria-hidden="true">🛠️</div>
+              <h3 data-i18n="skills.tools.title">Outillage</h3>
+              <ul class="chip-list">
+                <li data-i18n="skills.tools.item1">Outils manuels</li>
+                <li data-i18n="skills.tools.item2">Outils électroportatifs</li>
+              </ul>
+            </article>
+
+            <article class="skill-card glass reveal">
+              <div class="skill-card__icon" aria-hidden="true">💻</div>
+              <h3 data-i18n="skills.computer.title">Informatique</h3>
+              <ul class="chip-list">
+                <li>Excel</li>
+                <li>Word</li>
+                <li>PowerPoint</li>
+                <li>Canva</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= LANGUES ================= -->
+      <section id="languages" class="section languages" aria-label="Langues">
+        <div class="container section__inner">
+          <p class="section__kicker reveal" data-i18n="languages.kicker">Communication</p>
+          <h2 class="section__title reveal" data-i18n="languages.title">Langues</h2>
+
+          <div class="languages__grid">
+            <div class="gauge reveal">
+              <div class="gauge__head">
+                <span data-i18n="languages.french">Français</span>
+                <span class="gauge__level">C2</span>
+              </div>
+              <div class="gauge__track"><div class="gauge__fill" data-level="100" style="--level:0%"></div></div>
+              <p class="gauge__caption" data-i18n="languages.frenchCaption">Langue maternelle</p>
+            </div>
+
+            <div class="gauge reveal">
+              <div class="gauge__head">
+                <span data-i18n="languages.romanian">Roumain</span>
+                <span class="gauge__level">C1</span>
+              </div>
+              <div class="gauge__track"><div class="gauge__fill" data-level="83" style="--level:0%"></div></div>
+            </div>
+
+            <div class="gauge reveal">
+              <div class="gauge__head">
+                <span data-i18n="languages.english">Anglais</span>
+                <span class="gauge__level">B1</span>
+              </div>
+              <div class="gauge__track"><div class="gauge__fill" data-level="50" style="--level:0%"></div></div>
+            </div>
+
+            <div class="gauge reveal">
+              <div class="gauge__head">
+                <span data-i18n="languages.dutch">Néerlandais</span>
+                <span class="gauge__level">A2</span>
+              </div>
+              <div class="gauge__track"><div class="gauge__fill" data-level="33" style="--level:0%"></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= BÉNÉVOLAT ================= -->
+      <section id="volunteering" class="section volunteering" aria-label="Bénévolat">
+        <div class="container section__inner">
+          <p class="section__kicker reveal" data-i18n="volunteering.kicker">Engagement</p>
+          <h2 class="section__title reveal" data-i18n="volunteering.title">Bénévolat</h2>
+
+          <div class="timeline__card glass reveal">
+            <p class="timeline__period" data-i18n="volunteering.camp.period">2023 – aujourd'hui (saison estivale)</p>
+            <h3 class="timeline__role" data-i18n="volunteering.camp.role">Coordinateur &amp; bénévole</h3>
+            <p class="timeline__org" data-i18n="volunteering.camp.org">Camp d'été pour enfants</p>
+            <ul class="timeline__list">
+              <li data-i18n="volunteering.camp.bullet1">Co-organisation de 5 journées d'activités pour près de 300 enfants.</li>
+              <li data-i18n="volunteering.camp.bullet2">Participation à l'équipe d'organisation et d'administration de l'événement.</li>
+              <li data-i18n="volunteering.camp.bullet3">Coordination logistique et animation des activités sur place.</li>
+              <li data-i18n="volunteering.camp.bullet4">Encadrement et animation de groupes d'enfants.</li>
+              <li data-i18n="volunteering.camp.bullet5">Collaboration au sein d'une équipe de bénévoles.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CENTRES D'INTÉRÊT ================= -->
+      <section id="interests" class="section interests" aria-label="Centres d'intérêt">
+        <div class="container section__inner">
+          <p class="section__kicker reveal" data-i18n="interests.kicker">En dehors du travail</p>
+          <h2 class="section__title reveal" data-i18n="interests.title">Centres d'intérêt</h2>
+
+          <div class="swiper interests__swiper reveal">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="interest-card glass">
+                  <div class="interest-card__icon" aria-hidden="true">⚽</div>
+                  <p data-i18n="interests.football">Football &amp; analyse de matchs</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="interest-card glass">
+                  <div class="interest-card__icon" aria-hidden="true">🏎️</div>
+                  <p data-i18n="interests.f1">Formule 1</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="interest-card glass">
+                  <div class="interest-card__icon" aria-hidden="true">🥾</div>
+                  <p data-i18n="interests.hiking">Randonnée</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="interest-card glass">
+                  <div class="interest-card__icon" aria-hidden="true">⚙️</div>
+                  <p data-i18n="interests.mechanics">Mécanique</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="interest-card glass">
+                  <div class="interest-card__icon" aria-hidden="true">🏊</div>
+                  <p data-i18n="interests.swimming">Natation</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <section id="contact" class="section contact" aria-label="Contact">
+        <div class="container section__inner">
+          <p class="section__kicker reveal" data-i18n="contact.kicker">Disponible dès maintenant</p>
+          <h2 class="section__title reveal" data-i18n="contact.title">Contact</h2>
+          <p class="contact__subtitle reveal" data-i18n="contact.subtitle">
+            À la recherche d'un poste d'apprenti ou d'aide-technicien en électricité / CVC.
+          </p>
+
+          <div class="contact__grid reveal">
+            <a class="contact__card glass" href="mailto:cirdeiiulian11@gmail.com">
+              <span class="contact__icon" aria-hidden="true">✉️</span>
+              <span class="contact__label" data-i18n="contact.emailLabel">Email</span>
+              <span class="contact__value">cirdeiiulian11@gmail.com</span>
+            </a>
+            <a class="contact__card glass" href="tel:+32465476862">
+              <span class="contact__icon" aria-hidden="true">📞</span>
+              <span class="contact__label" data-i18n="contact.phoneLabel">Téléphone</span>
+              <span class="contact__value">+32 465 47 68 62</span>
+            </a>
+            <a class="contact__card glass" href="https://maps.google.com/?q=1090+Bruxelles,+Belgique" target="_blank" rel="noopener">
+              <span class="contact__icon" aria-hidden="true">📍</span>
+              <span class="contact__label" data-i18n="contact.locationLabel">Localisation</span>
+              <span class="contact__value">1090 Bruxelles, Belgique</span>
+            </a>
+          </div>
+
+          <a href="%BASE_URL%CV-fr.pdf" class="btn btn--primary contact__cta js-cv-link" download data-i18n="hero.cta.cv">Télécharger mon CV</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="footerYear"></span> CIRDEI Iulian-Bernard</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

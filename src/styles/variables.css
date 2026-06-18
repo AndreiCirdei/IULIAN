@@ -1,0 +1,29 @@
+/* Palette et échelles réutilisées dans tout le site. */
+:root {
+  /* Couleurs — 1 dominante sombre, 2 secondaires, 1 accent électrique vif */
+  --color-bg: #070b12;
+  --color-bg-soft: #0c121d;
+  --color-surface: rgba(255, 255, 255, 0.045);
+  --color-surface-strong: rgba(255, 255, 255, 0.08);
+  --color-border: rgba(255, 255, 255, 0.09);
+  --color-text: #eef1f6;
+  --color-text-muted: #93a0b3;
+  --color-accent: #2bf0ff;
+  --color-accent-rgb: 43, 240, 255;
+  --color-accent-2: #7c5cff;
+  --color-accent-soft: rgba(43, 240, 255, 0.12);
+
+  /* Typographie */
+  --font-display: 'Sora', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  /* Rythme / espacement */
+  --section-padding: clamp(4.5rem, 9vw, 8rem);
+  --container-width: 1180px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+
+  --shadow-glow: 0 0 60px rgba(var(--color-accent-rgb), 0.18);
+  --transition-fast: 0.25s ease;
+  --transition-medium: 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
